@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vercel HTML Uploader</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h2>🚀 Upload Website ke Vercel</h2>
+    <div id="dropZone" class="drop-zone">
+      <p>Tarik dan lepas folder website kamu di sini<br>atau klik untuk memilih file</p>
+      <input type="file" id="fileInput" multiple webkitdirectory mozdirectory hidden>
+    </div>
+    <div class="progress-container">
+      <div id="progressBar" class="progress-bar"></div>
+    </div>
+    <p id="status"></p>
+    <a id="deployLink" target="_blank"></a>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
